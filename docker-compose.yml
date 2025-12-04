@@ -11,13 +11,13 @@ services:
     env_file:
       - docker.env
     ports:
-      - 8080:8080  # qBittorrent WebUI
-      - 7878:7878  # Radarr WebUI
-      - 8989:8989  # Sonarr WebUI
-      - 8686:8686  # Lidarr WebUI
-      - 9696:9696  # Prowlarr WebUI
-      - 5055:5055  # Overseerr WebUI
-      - 7575:7575  # Homarr WebUI
+      - 8080:8080 # qBittorrent WebUI
+      - 7878:7878 # Radarr WebUI
+      - 8989:8989 # Sonarr WebUI
+      - 8686:8686 # Lidarr WebUI
+      - 9696:9696 # Prowlarr WebUI
+      - 5055:5055 # Overseerr WebUI
+      - 7575:7575 # Homarr WebUI
     restart: unless-stopped
     networks:
       vpn:
