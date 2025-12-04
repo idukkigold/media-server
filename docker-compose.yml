@@ -83,7 +83,7 @@ services:
     volumes:
       - E:\media-server\lidarr\config:/config
       - E:\media-server\downloads:/downloads
-      - E:\Plex\Music:/music
+      - /home/gurek/Media/music:/music
     depends_on:
       - nordvpn
     network_mode: "service:nordvpn"
