@@ -31,7 +31,7 @@ services:
     environment:
       - PUID=1001
       - PGID=545
-      - TZ=America/New_York
+      - TZ=Europe/Prague
       - WEBUI_PORT=8080
     volumes:
       - /home/gurek/Repos/media-servarr/configs/qbittorrent:/config
@@ -47,7 +47,7 @@ services:
     environment:
       - PUID=1001
       - PGID=545
-      - TZ=America/New_York
+      - TZ=Europe/Prague
     volumes:
       - /home/gurek/Repos/media-servarr/configs/radarr:/config
       - /home/gurek/Media/movies:/movies
@@ -63,7 +63,7 @@ services:
     environment:
       - PUID=1001
       - PGID=545
-      - TZ=America/New_York
+      - TZ=Europe/Prague
     volumes:
       - /home/gurek/Repos/media-servarr/configs/sonarr:/config
       - /home/gurek/Downloads/qbittorrent/media-servarr:/downloads
@@ -79,7 +79,7 @@ services:
     environment:
       - PUID=1001
       - PGID=545
-      - TZ=America/New_York
+      - TZ=Europe/Prague
     volumes:
       - /home/gurek/Repos/media-servarr/configs/lidarr:/config
       - /home/gurek/Downloads/qbittorrent/media-servarr:/downloads
@@ -95,7 +95,7 @@ services:
     environment:
       - PUID=1001
       - PGID=545
-      - TZ=America/New_York
+      - TZ=Europe/Prague
     volumes:
       - /home/gurek/Repos/media-servarr/configs/prowlarr:/config
     depends_on:
@@ -109,7 +109,7 @@ services:
     environment:
       - PUID=1001
       - PGID=545
-      - TZ=America/New_York
+      - TZ=Europe/Prague
     volumes:
       - /home/gurek/Repos/media-servarr/configs/overseerr:/app/config
     depends_on:
@@ -123,7 +123,7 @@ services:
     environment:
       - PUID=1001
       - PGID=545
-      - TZ=America/New_York
+      - TZ=Europe/Prague
     volumes:
       - /home/gurek/Repos/media-servarr/configs/homarr:/config
     depends_on:
