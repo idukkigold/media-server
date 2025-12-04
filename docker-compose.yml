@@ -34,8 +34,8 @@ services:
       - TZ=America/New_York
       - WEBUI_PORT=8080
     volumes:
-      - E:\media-server\qbittorrent\config:/config
-      - E:\media-server\downloads:/downloads
+      - /home/gurek/Repos/media-servarr/configs/qbittorrent:/config
+      - /home/gurek/Downloads/qbittorrent/media-servarr:/downloads
     depends_on:
       - nordvpn
     network_mode: "service:nordvpn"
@@ -49,9 +49,9 @@ services:
       - PGID=545
       - TZ=America/New_York
     volumes:
-      - E:\media-server\radarr\config:/config
+      - /home/gurek/Repos/media-servarr/configs/radarr:/config
       - E:\Plex\Movies:/movies
-      - E:\media-server\downloads:/downloads
+      - /home/gurek/Downloads/qbittorrent/media-servarr:/downloads
     depends_on:
       - nordvpn
     network_mode: "service:nordvpn"
@@ -65,8 +65,8 @@ services:
       - PGID=545
       - TZ=America/New_York
     volumes:
-      - E:\media-server\sonarr\config:/config
-      - E:\media-server\downloads:/downloads
+      - /home/gurek/Repos/media-servarr/configs/sonarr:/config
+      - /home/gurek/Downloads/qbittorrent/media-servarr:/downloads
       - E:\Plex\TV:/tv
     depends_on:
       - nordvpn
@@ -81,8 +81,8 @@ services:
       - PGID=545
       - TZ=America/New_York
     volumes:
-      - E:\media-server\lidarr\config:/config
-      - E:\media-server\downloads:/downloads
+      - /home/gurek/Repos/media-servarr/configs/lidarr:/config
+      - /home/gurek/Downloads/qbittorrent/media-servarr:/downloads
       - /home/gurek/Media/music:/music
     depends_on:
       - nordvpn
@@ -97,7 +97,7 @@ services:
       - PGID=545
       - TZ=America/New_York
     volumes:
-      - E:\media-server\prowlarr\config:/config
+      - /home/gurek/Repos/media-servarr/configs/prowlarr:/config
     depends_on:
       - nordvpn
     network_mode: "service:nordvpn"
@@ -111,7 +111,7 @@ services:
       - PGID=545
       - TZ=America/New_York
     volumes:
-      - E:\media-server\overseerr\config:/app/config
+      - /home/gurek/Repos/media-servarr/configs/overseerr:/app/config
     depends_on:
       - nordvpn
     network_mode: "service:nordvpn"
@@ -125,7 +125,7 @@ services:
       - PGID=545
       - TZ=America/New_York
     volumes:
-      - E:\media-server\homarr\config:/config
+      - /home/gurek/Repos/media-servarr/configs/homarr:/config
     depends_on:
       - nordvpn
     network_mode: "service:nordvpn"
