@@ -50,7 +50,7 @@ services:
       - TZ=America/New_York
     volumes:
       - /home/gurek/Repos/media-servarr/configs/radarr:/config
-      - E:\Plex\Movies:/movies
+      - /home/gurek/Media/movies:/movies
       - /home/gurek/Downloads/qbittorrent/media-servarr:/downloads
     depends_on:
       - nordvpn
@@ -67,7 +67,7 @@ services:
     volumes:
       - /home/gurek/Repos/media-servarr/configs/sonarr:/config
       - /home/gurek/Downloads/qbittorrent/media-servarr:/downloads
-      - E:\Plex\TV:/tv
+      - /home/gurek/Media/tv:/tv
     depends_on:
       - nordvpn
     network_mode: "service:nordvpn"
